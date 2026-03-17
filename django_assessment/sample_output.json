@@ -1,0 +1,48 @@
+{
+  "success_count": 3,
+  "rejected_count": 3,
+  "errors": [
+    {
+      "row": 3,
+      "data": {
+        "name": "Invalid User",
+        "email": "invalid-email",
+        "age": "150"
+      },
+      "errors": {
+        "email": [
+          "Enter a valid email address."
+        ],
+        "age": [
+          "Age must be between 0 and 120."
+        ]
+      }
+    },
+    {
+      "row": 4,
+      "data": {
+        "name": "Empty Name",
+        "email": "",
+        "age": "40"
+      },
+      "errors": {
+        "email": [
+          "This field may not be blank."
+        ]
+      }
+    },
+    {
+      "row": 5,
+      "data": {
+        "name": "Duplicate Email",
+        "email": "john@example.com",
+        "age": "35"
+      },
+      "errors": {
+        "email": [
+          "csv user with this email already exists."
+        ]
+      }
+    }
+  ]
+}
